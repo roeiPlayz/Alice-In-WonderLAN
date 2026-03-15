@@ -32,7 +32,7 @@ def route_packet(packet) -> None:
         return
     scapy.sendp(scapy.Ether() / packet[scapy.IP], iface=to_send_iface, verbose=True)
 
-d
+
 
 def main():
     # Sniffing on both interfaces
